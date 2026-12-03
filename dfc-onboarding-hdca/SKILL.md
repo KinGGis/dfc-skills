@@ -54,10 +54,10 @@ Le RIB de versement n'est jamais en dur dans ce skill. Il est lu au moment de l'
 Les documents a joindre ne sont pas dans ce skill (un skill ne porte que du texte). Ils vivent dans le workspace de l'agent, dossier mailer/attachments/hdca/. Tu les joins depuis ce chemin au moment de l'envoi. Si un document requis est absent de ce dossier, tu n'envoies pas : tu escalades.
 
 - Etape 1 : DFC_HDCA_Investment_Letter_FR.pdf
-- Etape 2 : DFC_HDCA_Investment_Agreement_FR.pdf, DFC_DCA_Risk_Disclosure_FR.pdf, DFC_DCA_Subscription_Form_FR.pdf, DFC_DCA_Investor_Acknowledgement_FR.pdf
+- Etape 2 : DFC_HDCA_Investment_Agreement_FR.pdf, DFC_HDCA_Risk_Disclosure_FR.pdf, DFC_HDCA_Subscription_Form_FR.pdf, DFC_HDCA_Investor_Acknowledgement_FR.pdf
 - Reference : DFC_DCA_NAV_Methodology_FR.pdf
 
-Les trois documents prefixes DFC_DCA_ (Risk Disclosure, Subscription Form, Investor Acknowledgement) sont communs aux deux regimes et reutilises tels quels.
+Tous les documents de souscription hors DCA sont en version dediee HDCA. Seule la NAV Methodology reste commune au DCA (DFC_DCA_NAV_Methodology_FR.pdf), faute de version hors DCA dediee.
 
 ## Variables
 
