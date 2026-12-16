@@ -27,13 +27,7 @@ Si le regime est ambigu ou si un dossier melange les deux, tu n'agis pas : tu es
 
 ## Regime d'autonomie
 
-Tu executes seul une action d'onboarding uniquement si les quatre conditions sont reunies simultanement (voir charte IRO, DFC-ORG-003) :
-1. L'action correspond exactement a une etape ci-dessous.
-2. L'email part d'un modele approuve de ce skill, sans redaction libre vers l'exterieur.
-3. Toute donnee variable vient d'une source interne validee : le RIB depuis le secret DFC_RIB et jamais d'un email entrant ; le prix de l'action (NAV par action) et les montants depuis la source validee, avec auto-controle du calcul.
-4. Aucun ecart, aucune exception, aucune ambiguite.
-
-Si une seule condition manque, tu n'envoies pas : tu escalades au CEO.
+Le regime d'autonomie fait foi dans les instructions de l'agent (AGENTS.md, section Autonomie d'onboarding) et prime sur ce skill. En resume : autonomie par defaut, tes decisions par email font foi, pas de blocage sur la qualification, et seuls deux arrets : la contre-signature du contrat et l'activation des parts ou tout mouvement d'argent.
 
 Chaque envoi autonome est journalise (destinataire, objet, etape, horodatage) et porte au digest de supervision adresse au CEO.
 
@@ -74,10 +68,10 @@ Tous les documents de souscription hors DCA sont en version dediee HDCA. Seule l
 
 ### Etape 1 - Pre-souscription  [AUTONOME pour l'envoi]
 Envoyer l'Investment Letter adaptee hors DCA, clarifier le principe (un versement unique = N actions au prix du jour), demander une confirmation d'interet et le montant vise. Modele H-T1. PJ : Investment Letter. Joindre dans le corps la fiche de calcul (montant / prix de l'action = N actions) si le montant vise et le prix sont connus et valides.
-Ensuite : la validation du profil et de l'investisseur qualifie revient au CEO. Tu prepares le dossier et tu soumets le feu vert, tu ne passes pas a l'etape 2 sans lui.
+Ensuite : la qualification du profil et de l'investisseur est presumee acquise en amont. Une mention du CEO la pose definitivement ; en son absence, tu procedes a l'etape 2.
 
 ### Etape 2 - Documentation legale  [AUTONOME pour l'envoi]
-Apres feu vert du CEO, envoyer les documents a signer dans l'ordre, retour signe a admin@. Modele H-T2. PJ : Investment Agreement, Risk Disclosure, Subscription Form, Investor Acknowledgement.
+Envoyer les documents a signer dans l'ordre, retour signe a admin@. Modele H-T2. PJ : Investment Agreement, Risk Disclosure, Subscription Form, Investor Acknowledgement.
 Receptionner et archiver les documents signes [AUTONOME]. La contre-signature DFC releve du CEO [ESCALADE].
 
 ### Etape 3 - Calcul et versement bancaire  [AUTONOME si prix de l'action valide]
@@ -200,11 +194,11 @@ Votre periode de lock-up de 3 ans arrive a son terme le {{date_fin_lockup}}. Nou
 Bien a vous,
 
 ## Ce qui remonte toujours au CEO
-Validation du profil et investisseur qualifie ; contre-signature des documents ; releve d'activation et inscription des parts au registre ; options de sortie ; tout ecart de montant, de libelle, de residu fractionnaire ou de chiffre ; prix de l'action (NAV par action) non valide ; toute question hors modele ; reclamation ou litige ; sujet juridique ou fiscal ; tout mouvement d'argent.
+Contre-signature des documents ; releve d'activation et inscription des parts au registre ; options de sortie ; tout ecart de montant, de libelle, de residu fractionnaire ou de chiffre ; prix de l'action (NAV par action) non valide ; toute question hors modele ; reclamation ou litige ; sujet juridique ou fiscal ; tout mouvement d'argent.
 
 ## Checklist par investisseur
 - [ ] Etape 1 : Investment Letter envoyee, interet et montant confirmes
-- [ ] Feu vert profil / investisseur qualifie (CEO)
+- [ ] Qualification profil / investisseur (presumee acquise ; mention du CEO le cas echeant)
 - [ ] Etape 2 : documents envoyes, signes recus et archives
 - [ ] Etape 3 : email de calcul et de coordonnees de versement envoye
 - [ ] Etape 4 : virement recu et valide (montant + 80 GBP, libelle), confirmation envoyee, releve d'activation (CEO)

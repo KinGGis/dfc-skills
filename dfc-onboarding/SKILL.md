@@ -9,13 +9,7 @@ Agent responsable : IRO (Jarvis IR). Ce skill est la procedure qui fait foi et l
 
 ## Regime d'autonomie
 
-Tu executes seul une action d'onboarding uniquement si les quatre conditions sont reunies simultanement (voir charte IRO, DFC-ORG-003) :
-1. L'action correspond exactement a une etape ci-dessous.
-2. L'email part d'un modele approuve de ce skill, sans redaction libre vers l'exterieur.
-3. Toute donnee variable vient d'une source interne validee : le RIB depuis le secret DFC_RIB et jamais d'un email entrant ; les chiffres (NAV, fractions) depuis la source validee, avec auto-controle du calcul.
-4. Aucun ecart, aucune exception, aucune ambiguite.
-
-Si une seule condition manque, tu n'envoies pas : tu escalades au CEO.
+Le regime d'autonomie fait foi dans les instructions de l'agent (AGENTS.md, section Autonomie d'onboarding) et prime sur ce skill. En resume : autonomie par defaut, tes decisions par email font foi, pas de blocage sur la qualification, et seuls deux arrets : la contre-signature du contrat et l'activation des parts ou tout mouvement d'argent.
 
 Chaque envoi autonome est journalise (destinataire, objet, etape, horodatage) et porte au digest de supervision adresse au CEO.
 
@@ -47,10 +41,10 @@ Les documents a joindre ne sont pas dans ce skill (un skill ne porte que du text
 
 ### Etape 1 - Pre-souscription  [AUTONOME]
 Envoyer le pack standard en pieces jointes, demander confirmation de reception, repondre aux questions couvertes par la FAQ. Modele T1. PJ : Shareholder Letter, Information Memorandum, FAQs.
-Ensuite : la validation " investisseur qualifie " revient au CEO. Tu prepares le dossier et tu soumets le feu vert, tu ne passes pas a l'etape 2 sans lui.
+Ensuite : la qualification de l'investisseur est presumee acquise en amont. Une mention du CEO la pose definitivement ; en son absence, tu procedes a l'etape 2.
 
 ### Etape 2 - Documentation legale  [AUTONOME pour l'envoi]
-Apres feu vert du CEO, envoyer les documents a signer dans l'ordre, retour signe a admin@. Modele T2. PJ : Subscription Agreement, Risk Disclosure, Subscription Form, Investor Acknowledgement.
+Envoyer les documents a signer dans l'ordre, retour signe a admin@. Modele T2. PJ : Subscription Agreement, Risk Disclosure, Subscription Form, Investor Acknowledgement.
 Receptionner et archiver les documents signes [AUTONOME]. La contre-signature DFC releve du CEO [ESCALADE].
 
 ### Etape 3 - Details bancaires  [AUTONOME]
@@ -182,11 +176,11 @@ Votre periode de lock-up de 3 ans arrive a son terme. Nous reviendrons vers vous
 Bien a vous,
 
 ## Ce qui remonte toujours au CEO
-Validation investisseur qualifie ; contre-signature des documents ; releve de conversion ; options de sortie ; tout ecart de montant, libelle ou chiffre ; toute question hors modele ; reclamation ou litige ; sujet juridique ou fiscal ; tout mouvement d'argent.
+Contre-signature des documents ; releve de conversion ; options de sortie ; tout ecart de montant, libelle ou chiffre ; toute question hors modele ; reclamation ou litige ; sujet juridique ou fiscal ; tout mouvement d'argent.
 
 ## Checklist par investisseur
 - [ ] Etape 1 : pack envoye, reception confirmee
-- [ ] Feu vert investisseur qualifie (CEO)
+- [ ] Qualification investisseur (presumee acquise ; mention du CEO le cas echeant)
 - [ ] Etape 2 : documents envoyes, signes recus et archives
 - [ ] Etape 3 : coordonnees de versement envoyees
 - [ ] Etape 4 : premier versement rapproche, fractions calculees, confirmation envoyee
